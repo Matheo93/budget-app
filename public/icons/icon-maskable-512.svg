@@ -1,0 +1,7 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#0d1117"/>
+  <rect x="51.2" y="51.2" width="409.6" height="409.6" fill="#0d1117" rx="40.96000000000001"/>
+  <circle cx="256" cy="256" r="179.2" fill="none" stroke="#30363d" stroke-width="20.48"/>
+  <circle cx="256" cy="256" r="179.2" fill="none" stroke="#22c55e" stroke-width="20.48" stroke-dasharray="281.6 1024" stroke-linecap="round" transform="rotate(-90 256 256)"/>
+  <text x="256" y="286.72" font-family="system-ui, sans-serif" font-size="92.16" font-weight="bold" fill="#e6edf3" text-anchor="middle">K$</text>
+</svg>
